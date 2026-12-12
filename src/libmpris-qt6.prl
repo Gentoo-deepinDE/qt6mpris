@@ -1,0 +1,5 @@
+QMAKE_PRL_BUILD_DIR = /home/halcyon_rain/ppa-work/qt6mpris-1.0.0.1/src
+QMAKE_PRO_INPUT = src.pro
+QMAKE_PRL_TARGET = libmpris-qt6.so.1.0.0
+QMAKE_PRL_CONFIG = lex yacc exceptions depend_includepath testcase_targets import_plugins import_qpa_plugin file_copies qmake_use qt warn_on release link_prl incremental shared plugin_manifest intelcet glibc_fortify_source trivial_auto_var_init_pattern stack_protector stack_clash_protection libstdcpp_assertions relro_now_linker linux unix posix gcc qt link_pkgconfig no_keywords create_pc create_prl no_install_prl have_target dll thread dbusadaptors dbusinterfaces moc resources
+QMAKE_PRL_VERSION = 1.0.0

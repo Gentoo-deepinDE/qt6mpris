@@ -1,0 +1,13 @@
+prefix=/usr
+exec_prefix=${prefix}
+libdir=${prefix}/lib/x86_64-linux-gnu
+includedir=${prefix}/include/x86_64-linux-gnu/qt6/MprisQt
+
+
+Name: MprisQt
+Description: MprisQt Library
+Version: 1.0.0
+Libs: -lmpris-qt6 
+Cflags: -I${includedir}
+Requires: Qt6Core Qt6DBus
+

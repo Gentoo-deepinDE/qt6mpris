@@ -1,0 +1,3 @@
+module org.nemomobile.mpris
+plugin mpris-qt6-qml-plugin
+typeinfo plugins.qmltypes
